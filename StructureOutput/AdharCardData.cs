@@ -10,7 +10,7 @@ namespace StructureOutput
 
         public string? Gender { get; set; }
 
-        public string? PanNumber { get; set; }
+        public string? AdharNumber { get; set; }
 
         public string? DateOfBirth { get; set; }
     }

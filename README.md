@@ -156,8 +156,8 @@ Example response:
 ```json
 {
   "name": "RAHUL KUMAR",
-  "fatherName": "SURESH KUMAR",
-  "AdharNumber": "ABCDE1234F",
+  "Gender": "Male",
+  "AdharNumber": "1213 3123 1212 1212",
   "dateOfBirth": "15/08/1990"
 }
 ```
@@ -165,16 +165,16 @@ Example response:
 The JSON response is deserialized into the following C# model:
 
 ```csharp
-public class AdharCardData
-{
-    public string? Name { get; set; }
+    public class AdharCardData
+    {
+        public string? Name { get; set; }
 
-    public string? FatherName { get; set; }
+        public string? Gender { get; set; }
 
-    public string? AdharNumber { get; set; }
+        public string? AdharNumber { get; set; }
 
-    public string? DateOfBirth { get; set; }
-}
+        public string? DateOfBirth { get; set; }
+    }
 ```
 
 ## 11. Execution Flow

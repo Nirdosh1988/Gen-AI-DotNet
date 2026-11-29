@@ -21,7 +21,7 @@ Rules:
 - Return only structured JSON.
 
  Expected JSON Structure:
- {Name : "" , Gender : "" , PanNumber : "" , DateOfBirth : ""}.
+ {Name : "" , Gender : "" , AdharNumber : "" , DateOfBirth : ""}.
 """;
 
 var message = new List<ChatMessage>
