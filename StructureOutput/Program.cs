@@ -2,7 +2,7 @@
 
 var apiKey = Environment.GetEnvironmentVariable("OPENAI_API_KEY") ?? throw new InvalidOperationException("Environment variable 'OPENAI_API_KEY' is not set");
 var client = new ChatClient("gpt-4.1-mini", apiKey);
-string imagePath = @"E:\Code Practice\Images\AdharCard.png"; // Replace with the actual path to your image
+string imagePath = @"E:\Code Practice\Images\Birthday.png"; // Replace with the actual path to your image AdharCard.png
 
 byte[] imageBytes = File.ReadAllBytes(imagePath);
 
@@ -21,14 +21,14 @@ Rules:
 - Return only structured JSON.
 
  Expected JSON Structure:
- {adharNumber : "" }.
+ {Name : "" , Gender : "" , PanNumber : "" , DateOfBirth : ""}.
 """;
 
 var message = new List<ChatMessage>
 {
     new SystemChatMessage(systemPrompt),
      new UserChatMessage(
-        ChatMessageContentPart.CreateTextPart("Extract the Aadhaar number from the image."),
+        ChatMessageContentPart.CreateTextPart("Extract the Adhar card details Name, Gender, Adhar Number, and Date of Birth from the image."),
         ChatMessageContentPart.CreateImagePart(
             BinaryData.FromBytes(imageBytes),
             "image/png",
