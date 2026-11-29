@@ -1,13 +1,17 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.14.36623.8
+# Visual Studio Version 18
+VisualStudioVersion = 18.12.12412.261 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TextCompletion", "TextCompletion\TextCompletion.csproj", "{1CBE5A27-310E-445D-9546-59D7BC57F398}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Embeddings", "Embeddings\Embeddings.csproj", "{DC83B518-8EE8-4019-9534-37BF7EE212D1}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FuntionCall", "FuntionCall\FuntionCall.csproj", "{6ACB445C-9B29-9192-921A-C3ADE4F399C8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RAGImplementation", "RAGImplementation\RAGImplementation.csproj", "{D6196EA5-0558-4633-9F81-2FB72ED8A192}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StructureOutput", "StructureOutput\StructureOutput.csproj", "{AEEF15C1-BEF9-49AA-AF68-4A6E24DCAE1E}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -27,6 +31,14 @@ Global
 		{6ACB445C-9B29-9192-921A-C3ADE4F399C8}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{6ACB445C-9B29-9192-921A-C3ADE4F399C8}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{6ACB445C-9B29-9192-921A-C3ADE4F399C8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D6196EA5-0558-4633-9F81-2FB72ED8A192}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D6196EA5-0558-4633-9F81-2FB72ED8A192}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D6196EA5-0558-4633-9F81-2FB72ED8A192}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D6196EA5-0558-4633-9F81-2FB72ED8A192}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AEEF15C1-BEF9-49AA-AF68-4A6E24DCAE1E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AEEF15C1-BEF9-49AA-AF68-4A6E24DCAE1E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AEEF15C1-BEF9-49AA-AF68-4A6E24DCAE1E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AEEF15C1-BEF9-49AA-AF68-4A6E24DCAE1E}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
